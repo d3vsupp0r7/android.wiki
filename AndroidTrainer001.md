@@ -1,0 +1,1 @@
+The scope of this project is to manage simple Android activity examples with a specific functionalities in order to help and fast forward development objectives.
